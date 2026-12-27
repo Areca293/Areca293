@@ -13,7 +13,7 @@
 
 <h2 align="center">Featured projects</h2>
 
-**[MyHOT](https://github.com/Areca293/MyHot)** — A bilingual tech news site built on [AIHOT](https://github.com/KKKKhazix/AIHOT). I added quota-aware model routing, deployed the site and now maintain it.
+**[MyHOT](https://github.com/Areca293/MyHot)** — A bilingual tech news site built on [AIHOT](https://github.com/KKKKhazix/AIHOT). I added quota-aware model routing, deployed the site and now maintain it. I also enabled independent publishing for each language and tuned how community discussions shape the Trending feed.
 
 **[HybridVAE](https://github.com/Areca293/HybridVAE)** — A network intrusion detector trained with limited labelled data. I built the XGBoost baseline and compared results by attack type.
 
