@@ -1,26 +1,15 @@
-<h1 align="center">Yingjun Sun</h1>
+# Hi, I'm Yingjun Sun 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yingjun-sun-94a486388/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:areca293@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Areca293?tab=repositories">All repositories</a>
-</p>
+I'm a software developer based in Cork, Ireland. I build web and mobile apps and use Python for machine learning and signal processing.
 
-<p align="center">
-  <a href="https://myhot.xyz/"><img src="https://raw.githubusercontent.com/Areca293/MyHot/89b2c8d8a1e3d0de89d32c54c05196cff7fb5437/assets/readme/en/cover.svg" width="520" alt="Visit MyHOT at myhot.xyz"></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/yingjun-sun-94a486388/) · [Email](mailto:areca293@gmail.com) · [All repositories](https://github.com/Areca293?tab=repositories)
 
-<p align="center">
-  <strong>MyHOT</strong> &nbsp;·&nbsp; Live and actively maintained<br>
-  Follow AI and computing news from announcements to independent tests.
-</p>
+## Featured projects
 
-<p align="center">
-  <a href="https://myhot.xyz/"><strong>English</strong></a> ·
-  <a href="https://myhot.xyz/zh" lang="zh-CN"><strong>简体中文</strong></a> ·
-  <a href="https://myhot.xyz/hot">Trending</a> ·
-  <a href="https://github.com/Areca293/MyHot">Source</a>
-</p>
+- **[MyHOT](https://github.com/Areca293/MyHot)** — AI and computing news in English and Chinese.
+- **[HybridVAE](https://github.com/Areca293/HybridVAE)** — A PyTorch model for detecting network intrusions with limited labelled data.
+- **EEG denoising** — My MSc research on how much signal history an online EEG filter needs.
+- **[CodeWave](https://github.com/Areca293/CodeWave)** — A journey planner for Ireland with live bus times and trip suggestions.
 
 <h2 align="center">Languages &amp; tools</h2>
 
@@ -107,24 +96,6 @@
 - **AI tools** &nbsp; [ChatGPT][chatgpt] · [Codex][codex] · [Claude Code][claude] · [Cursor][cursor]
 
 </details>
-
-<h2 align="center">More projects</h2>
-
-<p align="center">
-  <a href="https://github.com/Areca293/CodeWave"><strong>TripWave</strong></a> &nbsp;·&nbsp; Plan trips in Ireland
-</p>
-<p align="center">
-  <a href="https://github.com/Areca293/BFYP-Vote-System"><strong>BFYP</strong></a> &nbsp;·&nbsp; Polls in WeChat
-</p>
-<p align="center">
-  <a href="https://github.com/Areca293/Liverpool-Squad"><strong>Liverpool Squad</strong></a> &nbsp;·&nbsp; iOS team manager
-</p>
-<p align="center">
-  <a href="https://github.com/Areca293/HybridVAE"><strong>HybridVAE</strong></a> &nbsp;·&nbsp; Intrusion detection
-</p>
-<p align="center">
-  <a href="https://github.com/Areca293/AttendanceSystem"><strong>Attendance</strong></a> &nbsp;·&nbsp; Kotlin CLI prototype
-</p>
 
 [react]: https://github.com/Areca293/MyHot/tree/codex/myhot/apps/web/app/features/story
 [router]: https://github.com/Areca293/MyHot/blob/codex/myhot/apps/web/app/routes.ts
