@@ -42,8 +42,6 @@
   <a href="https://vuejs.org/"><img alt="Vue.js" height="22" src="https://img.shields.io/badge/Vue%20js-35495E?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=4FC08D"></a>
   <a href="https://nuxt.com/"><img alt="Nuxt" height="22" src="https://img.shields.io/badge/nuxt%20js-00C58E?style=for-the-badge&amp;logo=nuxt&amp;logoColor=white"></a>
   <a href="https://vite.dev/"><img alt="Vite" height="22" src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&amp;logo=vite&amp;logoColor=FFD62E"></a>
-  <a href="https://tailwindcss.com/"><img alt="Tailwind CSS" height="22" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&amp;logo=tailwind-css&amp;logoColor=white"></a>
-  <a href="https://vuetifyjs.com/"><img alt="Vuetify" height="22" src="https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&amp;logo=vuetify&amp;logoColor=white"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img alt="HTML5" height="22" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img alt="CSS3" height="22" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white"></a>
 </p>
