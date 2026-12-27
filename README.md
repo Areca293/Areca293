@@ -1,15 +1,23 @@
 # Hi, I'm Yingjun Sun 👋
 
-I'm a software developer based in Cork, Ireland. I build web and mobile apps and use Python for machine learning and signal processing.
+I build web and mobile apps in Cork, Ireland.<br>
+I love **vibe coding** with **AI agents** like Codex and Claude Code.
 
 [LinkedIn](https://www.linkedin.com/in/yingjun-sun-94a486388/) · [Email](mailto:areca293@gmail.com) · [All repositories](https://github.com/Areca293?tab=repositories)
 
 ## Featured projects
 
-- **[MyHOT](https://github.com/Areca293/MyHot)** — AI and computing news in English and Chinese.
-- **[HybridVAE](https://github.com/Areca293/HybridVAE)** — A PyTorch model for detecting network intrusions with limited labelled data.
-- **EEG denoising** — My MSc research on how much signal history an online EEG filter needs.
-- **[CodeWave](https://github.com/Areca293/CodeWave)** — A journey planner for Ireland with live bus times and trip suggestions.
+**[MyHOT](https://github.com/Areca293/MyHot)** · *Personal project*<br>
+I extended [AIHOT](https://github.com/KKKKhazix/AIHOT) into a bilingual tech news service that I deployed and now maintain. My scheduler tracks model quotas across four providers and can defer background translations to reserve capacity for new stories.
+
+**[HybridVAE](https://github.com/Areca293/HybridVAE)** · *Team project*<br>
+I built and tuned our XGBoost baseline for network intrusion detection. It scored **0.9162 macro F1** across nine classes. My per-class analysis revealed that it caught only two of five infiltration cases in the test set.
+
+**Online EEG denoising** · *MSc Computer Science dissertation, University College Cork*<br>
+I estimated a **convergence lower bound of B<sub>s</sub> ≈ 8** for the existing onEEGwaveLAD pipeline. Larger buffers yielded diminishing gains in my tests. I compared seven buffer sizes (1–64) against five baselines across 900 ERP-CORE N170 participant–channel pairs. I used Friedman and Nemenyi tests alongside Kneedle elbow detection to analyse 15 metrics.
+
+**[CodeWave](https://github.com/Areca293/CodeWave)** · *Team project*<br>
+I designed the interface for our Irish trip planner in Figma and built the AI recommendations page in Nuxt. Travellers can check distances and estimated costs in a side panel without leaving the map.
 
 ## Toolkit
 
