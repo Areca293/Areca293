@@ -36,13 +36,9 @@ I'm a software developer based in Cork, Ireland. I build web and mobile apps and
 
 **Backend & databases**<br>
 [<img alt="Django" height="22" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=green">](https://www.djangoproject.com/)
-[<img alt="Spring Boot" height="22" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&amp;logo=spring-boot&amp;logoColor=white">](https://spring.io/projects/spring-boot)
 [<img alt="Node.js" height="22" src="https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white">](https://nodejs.org/)
-[<img alt="Fastify" height="22" src="https://img.shields.io/badge/fastify-202020?style=for-the-badge&amp;logo=fastify&amp;logoColor=white">](https://fastify.dev/)
 [<img alt="PostgreSQL" height="22" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">](https://www.postgresql.org/)
 [<img alt="MySQL" height="22" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&amp;logo=mysql&amp;logoColor=white">](https://www.mysql.com/)
-[<img alt="MongoDB" height="22" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white">](https://www.mongodb.com/docs/)
-[<img alt="Redis" height="22" src="https://img.shields.io/badge/redis-CC0000.svg?&amp;style=for-the-badge&amp;logo=redis&amp;logoColor=white">](https://redis.io/docs/latest/)
 
 **Mobile**<br>
 [<img alt="iOS" height="22" src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&amp;logo=ios&amp;logoColor=white">](https://developer.apple.com/ios/)
@@ -61,14 +57,11 @@ I'm a software developer based in Cork, Ireland. I build web and mobile apps and
 [<img alt="Plotly" height="22" src="https://img.shields.io/badge/Plotly-239120?style=for-the-badge&amp;logo=plotly&amp;logoColor=white">](https://plotly.com/python/)
 [<img alt="Google Colab" height="22" src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&amp;logo=googlecolab&amp;color=525252">](https://colab.research.google.com/)
 
-**Testing & delivery**<br>
-[<img alt="pytest" height="22" src="https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white">](https://docs.pytest.org/en/stable/)
-[<img alt="Vitest" height="22" src="https://img.shields.io/badge/Vitest-%236E9F18?style=for-the-badge&amp;logo=Vitest&amp;logoColor=%23fcd703">](https://vitest.dev/)
+**Version control & deployment**<br>
 [<img alt="Git" height="22" src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&amp;logo=git&amp;logoColor=white">](https://git-scm.com/)
 [<img alt="GitHub Actions" height="22" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&amp;logo=github-actions&amp;logoColor=white">](https://docs.github.com/actions)
 [<img alt="Docker" height="22" src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&amp;logo=docker&amp;logoColor=white">](https://www.docker.com/)
 [<img alt="Linux" height="22" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">](https://www.kernel.org/)
-[<img alt="Bash" height="22" src="https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&amp;logo=GNU%20Bash&amp;logoColor=white">](https://www.gnu.org/software/bash/)
 
 **Editors & design**<br>
 [<img alt="IntelliJ IDEA" height="22" src="https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&amp;logo=intellij-idea&amp;logoColor=white">](https://www.jetbrains.com/idea/)
@@ -76,22 +69,3 @@ I'm a software developer based in Cork, Ireland. I build web and mobile apps and
 [<img alt="Xcode" height="22" src="https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&amp;logo=Xcode&amp;logoColor=white">](https://developer.apple.com/xcode/)
 [<img alt="Cursor" height="22" src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&amp;logo=Cursor&amp;logoColor=white">](https://cursor.com/)
 [<img alt="Figma" height="22" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&amp;logo=figma&amp;logoColor=white">](https://www.figma.com/)
-
-<details>
-<summary>More tools and libraries</summary>
-
-- **Frontend** &nbsp; [React Router](https://reactrouter.com/) · [TanStack Query](https://tanstack.com/query/latest) · [Axios](https://axios-http.com/) · [Leaflet](https://leafletjs.com/) · [Sass](https://sass-lang.com/)
-- **Backend** &nbsp; [Django REST Framework](https://www.django-rest-framework.org/) · [Express](https://expressjs.com/) · [Gunicorn](https://gunicorn.org/) · [Celery](https://docs.celeryq.dev/en/stable/) · [Zod](https://zod.dev/)
-- **APIs & feeds** &nbsp; [REST](https://developer.mozilla.org/en-US/docs/Glossary/REST) · [OpenAPI](https://www.openapis.org/) · [RSS](https://www.rssboard.org/rss-specification) · [MCP](https://modelcontextprotocol.io/)
-- **Model APIs** &nbsp; [OpenRouter](https://openrouter.ai/) · [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) · [Gemini](https://ai.google.dev/gemini-api/docs) · [Groq](https://console.groq.com/docs/overview)
-- **Apple platforms** &nbsp; [UIKit](https://developer.apple.com/documentation/uikit) · [Combine](https://developer.apple.com/documentation/combine) · [Core Data](https://developer.apple.com/documentation/coredata) · [WebKit](https://developer.apple.com/documentation/webkit)
-- **Cross-platform & WeChat** &nbsp; [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/) · [WXML](https://developers.weixin.qq.com/miniprogram/dev/framework/view/wxml/) · [WXSS](https://developers.weixin.qq.com/miniprogram/dev/framework/view/wxss.html) · [WeChat DevTools](https://developers.weixin.qq.com/miniprogram/dev/devtools/devtools.html)
-- **Storage & queues** &nbsp; [MyBatis](https://mybatis.org/mybatis-3/) · [Psycopg](https://www.psycopg.org/psycopg3/docs/) · [Flyway](https://www.red-gate.com/products/flyway/) · [pg-boss](https://github.com/timgit/pg-boss)
-- **Scientific computing** &nbsp; [MNE-Python](https://mne.tools/stable/) · [PyWavelets](https://pywavelets.readthedocs.io/en/latest/) · [imbalanced-learn](https://imbalanced-learn.org/stable/) · [joblib](https://joblib.readthedocs.io/) · [Matplotlib](https://matplotlib.org/) · [seaborn](https://seaborn.pydata.org/)
-- **Testing** &nbsp; [Testing Library](https://testing-library.com/) · [Playwright](https://playwright.dev/) · [JUnit](https://junit.org/) · [Node.js test runner](https://nodejs.org/api/test.html)
-- **Build & deployment** &nbsp; [npm](https://docs.npmjs.com/) · [uv](https://docs.astral.sh/uv/) · [Maven](https://maven.apache.org/) · [Gradle](https://gradle.org/) · [Docker Compose](https://docs.docker.com/compose/) · [Caddy](https://caddyserver.com/)
-- **Editors & code quality** &nbsp; [VS Code](https://code.visualstudio.com/) · [GitHub](https://docs.github.com/) · [Ruff](https://docs.astral.sh/ruff/) · [Prettier](https://prettier.io/)
-- **AI tools** &nbsp; [ChatGPT](https://chatgpt.com/) · [Codex](https://openai.com/codex/) · [Claude Code](https://code.claude.com/docs/en/overview)
-- **Documents & formats** &nbsp; [LaTeX](https://www.latex-project.org/) · [XML](https://www.w3.org/XML/)
-
-</details>
