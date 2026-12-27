@@ -13,17 +13,13 @@
 
 <h2 align="center">Featured projects</h2>
 
-**[MyHOT](https://github.com/Areca293/MyHot)** · *Personal project*<br>
-I extended [AIHOT](https://github.com/KKKKhazix/AIHOT) into a bilingual tech news service that I deployed and now maintain. My scheduler tracks model quotas across four providers and can defer background translations to reserve capacity for new stories.
+**[MyHOT](https://github.com/Areca293/MyHot)** — A bilingual tech news site built on [AIHOT](https://github.com/KKKKhazix/AIHOT). I added quota-aware model routing, deployed the site and now maintain it.
 
-**[HybridVAE](https://github.com/Areca293/HybridVAE)** · *Team project*<br>
-I built and tuned our XGBoost baseline for network intrusion detection. It scored **0.9162&nbsp;macro&nbsp;F1** across nine classes. My per-class analysis revealed that it caught only two of five infiltration cases in the test set.
+**[HybridVAE](https://github.com/Areca293/HybridVAE)** — A network intrusion detector trained with limited labelled data. I built the XGBoost baseline and compared results by attack type.
 
-**Online EEG denoising** · *MSc Computer Science dissertation, University College Cork*<br>
-I estimated a **convergence lower bound of B<sub>s</sub>&nbsp;≈&nbsp;8** for the existing onEEGwaveLAD pipeline. Larger buffers yielded diminishing gains in my tests. I compared seven buffer sizes (1–64) against five baselines across 900 ERP-CORE&nbsp;N170 participant–channel pairs. I used Friedman and Nemenyi tests alongside Kneedle elbow detection to analyse 15 metrics.
+**Online EEG denoising** — I tested how buffer size affects signal quality in onEEGwaveLAD and estimated where the gains start to taper off.
 
-**[CodeWave](https://github.com/Areca293/CodeWave)** · *Team project*<br>
-I designed the interface for our Irish trip planner in Figma and built the AI recommendations page in Nuxt. Travellers can check distances and estimated costs in a side panel without leaving the map.
+**[CodeWave](https://github.com/Areca293/CodeWave)** — A trip planner for Ireland. I designed the interface and built a panel for exploring AI-recommended stops without leaving the map.
 
 <h2 align="center">Toolkit</h2>
 
